@@ -1,7 +1,7 @@
 Hitch Angle Trailer Control wiki
 
 - [[Background and motivation]]
-    - [Project Overview](NA)
+    - [Project Overview](https://github.com/lfc-256/ControlBDA/wiki/Background-and-motivation#project-overview)
     - [Scope](NA)
 - [[Modelling of wheeled vehicles]]
     - [Kinematic Bicycle Model](NA)
