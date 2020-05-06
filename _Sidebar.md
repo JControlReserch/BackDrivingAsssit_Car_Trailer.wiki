@@ -15,4 +15,4 @@ Hitch Angle Trailer Control wiki
 - [[Results]]
 - [[Glossary]]
 - [[Appendix]]
-    - [Ackermann Steringwheel](NA)
+    - [Ackermann steering geometry](NA)
