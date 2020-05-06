@@ -15,4 +15,4 @@ Hitch Angle Trailer Control wiki
 - [[Results]]
 - [[Glossary]]
 - [[Appendix]]
-    - [Ackermann steering geometry](NA)
+    - [Ackermann steering geometry](https://github.com/lfc-256/ControlBDA/wiki/Appendix#ackermanm-steering-geometry)
