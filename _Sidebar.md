@@ -1,8 +1,8 @@
-TDF wiki
+Hitch Angle Trailer Control wiki
 
-- [[Checkpoint-instructions]]
-    - [Calendar week tags](https://github.conti.de/ADAS/TDF/wiki/Checkpoint-instructions#calendar-week-tags)
-    - [Release tags](https://github.conti.de/ADAS/TDF/wiki/Checkpoint-instructions#release-tags)
+- [[Background and motivation]]
+    - [Project Overview](NA)
+    - [Scope](NA)
 - [[Pull request instructions]]
 - [[Testing]]
 - [[Glossary]]
