@@ -11,3 +11,5 @@ To analyze the kinematics of the bicycle model is selected a reference point X, 
 * The center of the rear axle
 * The center of the front axle
 * The center of gravity (CG)
+
+![Reference Points of the Kinematic Bicycle Model](https://miro.medium.com/max/1400/1*HqL41nnKnn99tAI7nlJk8Q.png)
