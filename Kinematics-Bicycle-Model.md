@@ -22,15 +22,15 @@ The elements of the image above are:
 * Points xr, yr: The location of the rear axle reference
 * θ (Theta): Heading of the bicycle
 * L: Length of the bicycle (Measured between the two wheel axles)
-*𝛿 (Delta): Steering angle for the front wheel
+* 𝛿 (Delta): Steering angle for the front wheel
 * v (velocity): Points in the same direction as each wheel
 
 ![](https://miro.medium.com/max/1244/1*fQ_x52-TsFIn8OpKpqWRgA.png)
 
 When applying Instantaneous Center of Rotation (see the image above) the following values are obtained.
 
-*ω (Omega): Rotation rate of the bicycle
-*θ (Theta): Heading of the bicycle
+* ω (Omega): Rotation rate of the bicycle
+* θ (Theta): Heading of the bicycle
 * Points xr, yr: The location of the rear axle reference
 
 ### Kinematic Ecuations with a reference point X, Y at front axle. 
