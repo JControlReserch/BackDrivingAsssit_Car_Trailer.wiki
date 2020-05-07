@@ -4,8 +4,10 @@
 
 This model has a great response with the vehicle motion in normal driving conditions. The model has long been used because of its simplicity and adherence to the nonholonomic constraints of a car (it is assumed the vehicle operates on a 2D plane).
 
-There are three types of Kinematics Bicycle Model:
+Front Wheel Steering Model.- The front wheel orientation can be controlled relative to the heading of the vehicle. 
 
-* Front Wheel Steering Model.- The front wheel orientation can be controlled relative to the heading of the vehicle. 
-* 
 
+To analyze the kinematics of the bicycle model is selected a reference point X, Y on the vehicle wich can be placed at:
+* The center of the rear axle
+* The center of the front axle
+* The center of gravity (CG)
