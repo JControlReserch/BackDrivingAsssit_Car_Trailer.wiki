@@ -5,7 +5,7 @@ Hitch Angle Trailer Control wiki
     - [Scope](https://github.com/lfc-256/ControlBDA/wiki/Background-and-motivation#scope)
 - [[Modelling of wheeled vehicles]]
     - [Kinematic Bicycle Model](https://github.com/lfc-256/ControlBDA/wiki/Kinematics-Bicycle-Model)
-    - [The general n-trailer](NA)
+    - [The general n-trailer](https://github.com/lfc-256/ControlBDA/wiki/Modelling-of-wheeled-vehicles#the-general-n-trailer)
     - [Model differential equations](NA)
     - [Model Validation](NA)
 - [[Vehicle control]]
