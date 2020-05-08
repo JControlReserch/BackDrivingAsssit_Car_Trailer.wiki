@@ -33,6 +33,8 @@ When applying Instantaneous Center of Rotation (see the image above) the followi
 * θ (Theta): Heading of the bicycle
 * Points xr, yr: The location of the rear axle reference
 
+![f1]
+
 ### Kinematic Ecuations with a reference point X, Y at front axle. 
 
 ![](https://miro.medium.com/max/1154/1*quYLIB8xnQhziE6tNnohyA.png)
@@ -42,3 +44,6 @@ When applying Instantaneous Center of Rotation (see the image above) the followi
 ![](https://miro.medium.com/max/1022/1*xPrzxv8Pwhj6j9Sx0faCLg.png)
 ## The general _n_-trailer
 The _n_-trailer system, i.e. a mobile robot pulling an arbitrary number of trailers is a typical example of system in which the nonholonomic kinematic constraints, due to the assumption of rolling without slipping of the wheels, play a determinant role. The configuration of the system is given by two position coordinates and _n_+1 angles and, normally, two are the available inputs, representing the steering and translational actuators of the pulling cart. The number of trailers can be increased at will: adding a trailer simply means adding a nonholonomic constraint to the system or, equivalently, an orientation angle to the configuration space.
+
+
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{m_0}{\sqrt{1-{\frac{v^2}{c^2}}}}
