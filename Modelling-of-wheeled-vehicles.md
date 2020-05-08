@@ -68,6 +68,23 @@ When applying Instantaneous Center of Rotation (see the image above) the followi
 ### Kinematic Ecuations with a reference point X, Y at  the center of gravity.
 
 ![](https://miro.medium.com/max/1022/1*xPrzxv8Pwhj6j9Sx0faCLg.png)
+
+When applying Instantaneous Center of Rotation (see the image above) the following values are obtained.
+
+* ω (Omega): Rotation rate of the bicycle
+* θ (Theta): Heading of the bicycle
+* β (Beta): Slip angle
+* Points xc, yc: The location of the rear axle reference
+* ![f13] : Velocity component of the reference point in the x direction
+* ![f14] : Velocity component of the reference point in the y direction
+
+![f15]
+
+![f16]
+
+![f17]
+
+
 ## The general _n_-trailer
 The _n_-trailer system, i.e. a mobile robot pulling an arbitrary number of trailers is a typical example of system in which the nonholonomic kinematic constraints, due to the assumption of rolling without slipping of the wheels, play a determinant role. The configuration of the system is given by two position coordinates and _n_+1 angles and, normally, two are the available inputs, representing the steering and translational actuators of the pulling cart. The number of trailers can be increased at will: adding a trailer simply means adding a nonholonomic constraint to the system or, equivalently, an orientation angle to the configuration space.
 
@@ -84,3 +101,10 @@ The _n_-trailer system, i.e. a mobile robot pulling an arbitrary number of trail
 [f10]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{\theta}=\omega=\frac{vSin\delta}{L}
 [f11]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{x_f}=vCos(\theta\+\delta)
 [f12]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{y_f}=vSin(\theta\+\delta)
+[f13]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{x_c}
+[f14]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{y_c}
+[f15]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{\theta}=\omega=\frac{vCos\betatan\delta}{L}
+[f16]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{x_c}=vCos(\theta\+\beta)
+[f17]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{y_c}=vSin(\theta\+\beta)
+
+
