@@ -32,8 +32,8 @@ When applying Instantaneous Center of Rotation (see the image above) the followi
 * ω (Omega): Rotation rate of the bicycle
 * θ (Theta): Heading of the bicycle
 * Points xr, yr: The location of the rear axle reference
-* ![f7]:Velocity component of the reference point in the x direction
-* ![f8]:Velocity component of the reference point in the y direction
+* ![f7] : Velocity component of the reference point in the x direction
+* ![f8] : Velocity component of the reference point in the y direction
 
 
 ![f1]
@@ -46,7 +46,6 @@ When applying Instantaneous Center of Rotation (see the image above) the followi
 
 ![f5]
 
-![f6]
 
 ### Kinematic Ecuations with a reference point X, Y at front axle. 
 
@@ -64,6 +63,5 @@ The _n_-trailer system, i.e. a mobile robot pulling an arbitrary number of trail
 [f3]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{\theta}=\omega=\frac{v}{R}=\frac{vtan\delta}{L}
 [f4]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{x_r}=vcos\theta
 [f5]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{y_r}=vsin\theta
-[f6]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{\theta}=\frac{vtan\delta}{L}
-[f7]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{x_r}
-[f8]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{y_r}
+[f6]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{x_r}
+[f7]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{y_r}
