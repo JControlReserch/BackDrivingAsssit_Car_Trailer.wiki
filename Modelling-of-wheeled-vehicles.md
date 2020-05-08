@@ -103,7 +103,7 @@ The _n_-trailer system, i.e. a mobile robot pulling an arbitrary number of trail
 [f12]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{y_f}=vSin(\theta\+\delta)
 [f13]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{x_c}
 [f14]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{y_c}
-[f15]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{\theta}=\omega=\frac{vCos\beta tan\delta}{L}
+[f15]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{\theta}=\omega=\frac{vCos\beta\tan\delta}{L}
 [f16]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{x_c}=vCos(\theta\+\beta)
 [f17]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{y_c}=vSin(\theta\+\beta)
 
