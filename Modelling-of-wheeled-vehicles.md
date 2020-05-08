@@ -51,6 +51,20 @@ When applying Instantaneous Center of Rotation (see the image above) the followi
 
 ![](https://miro.medium.com/max/1154/1*quYLIB8xnQhziE6tNnohyA.png)
 
+When applying Instantaneous Center of Rotation (see the image above) the following values are obtained.
+
+* ω (Omega): Rotation rate of the bicycle
+* θ (Theta): Heading of the bicycle
+* Points xf, yf: The location of the rear axle reference
+* ![f8] : Velocity component of the reference point in the x direction
+* ![f9] : Velocity component of the reference point in the y direction
+
+![f10]
+
+![f11]
+
+![f12]
+
 ### Kinematic Ecuations with a reference point X, Y at  the center of gravity.
 
 ![](https://miro.medium.com/max/1022/1*xPrzxv8Pwhj6j9Sx0faCLg.png)
@@ -61,7 +75,12 @@ The _n_-trailer system, i.e. a mobile robot pulling an arbitrary number of trail
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{\theta}=\omega=\frac{v}{R}
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=tan\delta=\frac{L}{R}
 [f3]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{\theta}=\omega=\frac{v}{R}=\frac{vtan\delta}{L}
-[f4]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{x_r}=vcos\theta
-[f5]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{y_r}=vsin\theta
+[f4]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{x_r}=vCos\theta
+[f5]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{y_r}=vSin\theta
 [f6]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{x_r}
 [f7]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{y_r}
+[f8]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{x_f}
+[f9]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{y_f}
+[f10]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{\theta}=\omega=\frac{vSin\delta}{L}
+[f11]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{x_f}=vCos(\theta+\delta)
+[f12]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{y_f}=vSin(\theta+\delta)
