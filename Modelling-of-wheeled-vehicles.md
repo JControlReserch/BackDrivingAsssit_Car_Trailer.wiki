@@ -58,7 +58,7 @@ The _n_-trailer system, i.e. a mobile robot pulling an arbitrary number of trail
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{\theta}=\omega=\frac{v}{R}
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=tan\delta=\frac{L}{R}
-[f3]: http://chart.apis.google.com/chart?cht=tx&chl=\theta^.=\omega=\frac{v}{R}=\frac{vtan\delta}{L}
+[f3]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{\theta}=\omega=\frac{v}{R}=\frac{vtan\delta}{L}
 [f4]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{x_r}=vcos\theta
 [f5]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{y_r}=vsin\theta
 [f6]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{\theta}=\frac{vtan\delta}{L}
