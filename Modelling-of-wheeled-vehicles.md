@@ -41,6 +41,10 @@ When applying Instantaneous Center of Rotation (see the image above) the followi
 
 ![f4]
 
+![f5]
+
+![f6]
+
 ### Kinematic Ecuations with a reference point X, Y at front axle. 
 
 ![](https://miro.medium.com/max/1154/1*quYLIB8xnQhziE6tNnohyA.png)
