@@ -39,6 +39,8 @@ When applying Instantaneous Center of Rotation (see the image above) the followi
 
 ![f3]
 
+![f4]
+
 ### Kinematic Ecuations with a reference point X, Y at front axle. 
 
 ![](https://miro.medium.com/max/1154/1*quYLIB8xnQhziE6tNnohyA.png)
@@ -53,3 +55,4 @@ The _n_-trailer system, i.e. a mobile robot pulling an arbitrary number of trail
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=\theta^.=\omega=\frac{v}{R}
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=tan\delta=\frac{L}{R}
 [f3]: http://chart.apis.google.com/chart?cht=tx&chl=\theta^.=\omega=\frac{v}{R}=\frac{vtan\delta}{L}
+[f4]: http://chart.apis.google.com/chart?cht=tx&chl=\dot x
