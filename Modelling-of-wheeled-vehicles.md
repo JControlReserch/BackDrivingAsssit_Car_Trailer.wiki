@@ -34,6 +34,7 @@ When applying Instantaneous Center of Rotation (see the image above) the followi
 * Points xr, yr: The location of the rear axle reference
 
 ![f1]
+
 ![f2]
 
 ### Kinematic Ecuations with a reference point X, Y at front axle. 
