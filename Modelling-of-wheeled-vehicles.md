@@ -32,8 +32,8 @@ When applying Instantaneous Center of Rotation (see the image above) the followi
 * ω (Omega): Rotation rate of the bicycle
 * θ (Theta): Heading of the bicycle
 * Points xr, yr: The location of the rear axle reference
-* ![f7] : Velocity component of the reference point in the x direction
-* ![f8] : Velocity component of the reference point in the y direction
+* ![f6] : Velocity component of the reference point in the x direction
+* ![f7] : Velocity component of the reference point in the y direction
 
 
 ![f1]
