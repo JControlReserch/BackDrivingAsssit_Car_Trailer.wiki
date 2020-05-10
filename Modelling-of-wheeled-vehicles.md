@@ -87,6 +87,7 @@ When applying Instantaneous Center of Rotation (see the image above) the followi
 
 ## The general _n_-trailer
 The _n_-trailer system, i.e. a mobile robot pulling an arbitrary number of trailers is a typical example of system in which the nonholonomic kinematic constraints, due to the assumption of rolling without slipping of the wheels, play a determinant role. The configuration of the system is given by two position coordinates and _n_+1 angles and, normally, two are the available inputs, representing the steering and translational actuators of the pulling cart. The number of trailers can be increased at will: adding a trailer simply means adding a nonholonomic constraint to the system or, equivalently, an orientation angle to the configuration space.
+The usual model for the pulling cart and for the trailers consistes of a single axle with two wheels that are assumed parallel, neglecting, in the steering pair, the difference due to the fact that rotations must occur around a single center of rotation. Each axle is hitched to the preceding trailer by means of a rigid bar. Every axle is hitched exactly in the middle of the axle in front of it, i.e. only axle-to-axle connection are present.
 
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{\theta}=\omega=\frac{v}{R}
