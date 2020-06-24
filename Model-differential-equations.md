@@ -1,0 +1,16 @@
+### In this page we develops the analytical model of vehicle-trailer combination
+
+In the model, the tires of each axle are represented as a single tire. 
+The parameters are defined below:
+
+* Deltha: front wheel steering angle
+* Tetha: hitch angle
+* m1: mass of the vehicle
+* m2: mass of the trailer
+* Iz1: yaw moment of inertia of the vehicle
+* Iz2: yaw moment of inertia of the trailer
+* a1: distance of the vehicle front axle to the center of mass
+* b1: distance of the vehicle rear axle to the center of mass
+* e1: distance of the rear axle of the vehicle to the hitch point
+* c1=b1+e1
+* 
