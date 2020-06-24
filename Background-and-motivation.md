@@ -12,7 +12,7 @@ The second type is dynamics in nature and may lead to oscillatory response with 
 ### Justification:
 Since no direct feedback information about the trailer motion or even knowledge of trailer parameters is one of the most important issues for system intended for production
 
-**In this project, dynamic, stability, and stabilizing control of the articulated vehicle is investigated using first an analytical model and then combination of testing and full vehicle simulations. Model-free control is introduced as principal stabilizing technique of lateral behavior of passenger vehicle with trailer system.**
+**In this project, dynamic, stability, and stabilizing control of the articulated vehicle is investigated using first an analytical model and then combination of testing and full vehicle simulations. Model-free control is introduced as principal stabilizing technique of lateral behavior in passenger vehicle with trailer system.**
 
 ## Scope.
 
