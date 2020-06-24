@@ -12,5 +12,11 @@ The parameters are defined below:
 * a1: distance of the vehicle front axle to the center of mass
 * b1: distance of the vehicle rear axle to the center of mass
 * e1: distance of the rear axle of the vehicle to the hitch point
-* c1=b1+e1
+* c1=b1+e1: distance of the hitch point to the vehicle center of mass
+* a2: distance of the trailer center of mass to the hitch point 
+* b2: distance of the trailer center of mass to the trailer axle
+* Omega1: yaw rate of the vehicle
+* Omega2: yaw rate of the trailer
+* 
+* 
 * 
