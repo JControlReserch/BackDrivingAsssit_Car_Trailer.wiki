@@ -15,3 +15,5 @@ Since no direct feedback information about the trailer motion or even knowledge 
 **In this project, dynamic, stability, and stabilizing control of the articulated vehicle is investigated using first an analytical model and then combination of testing and full vehicle simulations. Model-free control is introduced as principal stabilizing system of lateral behavior of passenger vehicle with trailer system.**
 
 ## Scope.
+
+The projects is spited in three main sections. As development team, is expected covered full project build in time following information provided in [milestones](https://github.com/lfc-256/ControlBDA/milestones).
