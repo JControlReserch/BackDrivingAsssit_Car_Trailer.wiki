@@ -1,4 +1,4 @@
-Hitch Angle Trailer Control wiki
+Lateral control for passenger cars with trailer WIKI
 
 - [[Background and motivation]]
     - [Project Overview](https://github.com/lfc-256/ControlBDA/wiki/Background-and-motivation#project-overview)
