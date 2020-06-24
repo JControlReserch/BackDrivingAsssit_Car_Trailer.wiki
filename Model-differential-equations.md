@@ -17,6 +17,10 @@ The parameters are defined below:
 * b2: distance of the trailer center of mass to the trailer axle
 * Omega1: yaw rate of the vehicle
 * Omega2: yaw rate of the trailer
-* 
+* Vy1: lateral velocities at the center of mass
+* Vy2: lateral velocities at the center of mass
+* DelthaMz1: yaw moment of the vehicle
+* ay1: lateral accelerations at the vehicle center of mass
+* ay2: lateral accelerations at the trailer center of mass
 * 
 * 
