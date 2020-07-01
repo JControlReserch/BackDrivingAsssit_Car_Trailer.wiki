@@ -94,6 +94,19 @@ In many practical situations, the standard n-trailer is not a realistic configur
 
 ![generalntrailer](https://user-images.githubusercontent.com/63832061/81509376-cdfcbe00-92cf-11ea-8345-d75e7f143fb3.PNG)
 
+## Model Validation
+### Trailer Tongue
+There are 3 main styles of tongue
+* The straight tongue
+* The Compound tongue
+* The "A" frame tongue
+The longer a tongue can be (to a point where the tongue weight becomes excessive) the more smoothly and stable the trailer will travel. It will also be more responsive and forgiving when reversing.
+Short tongue trailers are prone to rapid and sometimes unexpected turning, slight movements of the towing vehicle can put the trailer into a jackknife in a moment of inattention.
+Most trailer manufacturers have their own standard length for a given size of trailer based on experience, trailer stability, turning and reversing responsiveness, axle position and the trailers maximum load capacity.
+Trailer tongues need to be at least as long as half the tow vehicles width. Most cars and SUVs’ range between 5' (60" or 1.52m) to 6 1/2' (78" or 1.98m) so the minimum length of tongue needs to be half of this plus a little bit more (say 8-12" or 0.203-0.304m) to gain a margin of clearance when turning and to add stability to the trailer.
+Many designers make tongues at 30" to 36" (0.76 to 0.91m), but it seems to be the sweet spot when the tongue gets to the 40" to 48" length (1.01 to 1.21m).
+
+In summary, we can set the trailer tongue length (g) between 30" to 48" (0.76 to 1.21m).
 
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{\theta}=\omega=\frac{v}{R}
