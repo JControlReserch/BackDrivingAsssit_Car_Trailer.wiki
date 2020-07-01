@@ -111,10 +111,9 @@ Trailer tongues need to be at least as long as half the tow vehicles width. Most
 In summary, we can set the trailer tongue length (g) between **30" to 48"** (0.76 to 1.21m).
 In the following images you can see some examples of the measurement of trailer tongues.
 
-![trailer3](https://user-images.githubusercontent.com/63832061/86285923-243cfd80-bbab-11ea-9957-a408e4874685.PNG)
-![trailer2](https://user-images.githubusercontent.com/63832061/86285957-31f28300-bbab-11ea-9b07-2efd50167d2e.PNG)
-![trailer1](https://user-images.githubusercontent.com/63832061/86285983-40409f00-bbab-11ea-8440-662b7a8649f8.png)
-
+![trailer3](https://user-images.githubusercontent.com/63832061/86286347-e7253b00-bbab-11ea-99c8-87fe03827554.PNG)
+![trailer2](https://user-images.githubusercontent.com/63832061/86286394-fc01ce80-bbab-11ea-939c-d5015dcbe779.PNG)
+![trailer1](https://user-images.githubusercontent.com/63832061/86286416-06bc6380-bbac-11ea-9b1e-76be91eff347.png)
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{\theta}=\omega=\frac{v}{R}
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=tan\delta=\frac{L}{R}
