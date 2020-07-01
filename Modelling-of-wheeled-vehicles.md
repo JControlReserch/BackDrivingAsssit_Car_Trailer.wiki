@@ -103,11 +103,17 @@ There are 3 main styles of tongue
 
 The longer a tongue can be (to a point where the tongue weight becomes excessive) the more smoothly and stable the trailer will travel. It will also be more responsive and forgiving when reversing.
 Short tongue trailers are prone to rapid and sometimes unexpected turning, slight movements of the towing vehicle can put the trailer into a jackknife in a moment of inattention.
+
 Most trailer manufacturers have their own standard length for a given size of trailer based on experience, trailer stability, turning and reversing responsiveness, axle position and the trailers maximum load capacity.
-Trailer tongues need to be at least as long as half the tow vehicles width. Most cars and SUVs’ range between 5' (60" or 1.52m) to 6 1/2' (78" or 1.98m) so the minimum length of tongue needs to be half of this plus a little bit more (say 8-12" or 0.203-0.304m) to gain a margin of clearance when turning and to add stability to the trailer.
-Many designers make tongues at 30" to 36" (0.76 to 0.91m), but it seems to be the sweet spot when the tongue gets to the 40" to 48" length (1.01 to 1.21m).
+
+Trailer tongues need to be at least as long as half the tow vehicles width. Most cars and SUVs’ range between 5' (60" or 1.52m) to 6 1/2' (78" or 1.98m) so the minimum length of tongue needs to be half of this plus a little bit more (say 8-12" or 0.203-0.304m) to gain a margin of clearance when turning and to add stability to the trailer. Many designers make tongues at 30" to 36" (0.76 to 0.91m), but it seems to be the sweet spot when the tongue gets to the 40" to 48" length (1.01 to 1.21m).
 
 In summary, we can set the trailer tongue length (g) between **30" to 48"** (0.76 to 1.21m).
+In the following images you can see some examples of the measurement of trailer tongues.
+
+![trailer3](https://user-images.githubusercontent.com/63832061/86285923-243cfd80-bbab-11ea-9957-a408e4874685.PNG)
+![trailer2](https://user-images.githubusercontent.com/63832061/86285957-31f28300-bbab-11ea-9b07-2efd50167d2e.PNG)
+![trailer1](https://user-images.githubusercontent.com/63832061/86285983-40409f00-bbab-11ea-8440-662b7a8649f8.png)
 
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{\theta}=\omega=\frac{v}{R}
