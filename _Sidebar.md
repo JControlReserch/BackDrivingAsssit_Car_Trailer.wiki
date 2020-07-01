@@ -7,7 +7,7 @@ Lateral control for passenger cars with trailer WIKI
     - [Kinematic Bicycle Model](https://github.com/lfc-256/ControlBDA/wiki/Modelling-of-wheeled-vehicles#kinematics-bicycle-model)
     - [The general n-trailer](https://github.com/lfc-256/ControlBDA/wiki/Modelling-of-wheeled-vehicles#the-general-n-trailer)
     - [Model differential equations](NA)
-    - [Model Validation](NA)
+    - [Model Validation](https://github.com/lfc-256/ControlBDA/wiki/Modelling-of-wheeled-vehicles#model-validation)
 - [[Vehicle control]]
     - [Optimal control](NA)
     - [Model-free control](NA)
