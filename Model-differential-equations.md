@@ -10,22 +10,7 @@ Prueba
 ## Model Validation
 Description
 
-### Jackknife restrictions
 
-To prevent a possible collision with trailer and vehicle called event jackknife a solution is keep trailer restricted in range of angle movement from hitch. This angle are directly dependent from trailer width (**W**) and trailer tongue length (**g**).
-The size of Cargo Trailer and Utility Trailer are showing in the two images below.
-
-![Table1](https://user-images.githubusercontent.com/57429237/86169605-83354080-badf-11ea-964b-3524a04f05bf.png)
-![Table2](https://user-images.githubusercontent.com/57429237/86169732-abbd3a80-badf-11ea-8ed7-af5de5e57579.png)
-
-We can obtain the relation of the tongue length and width of trailer, finding the geometrically jackknife angle (in degrees).
-Using the equation:
-![Equation](https://user-images.githubusercontent.com/57597627/86279946-83e1db80-bba0-11ea-81e9-6e293821b471.png)
-
-The variation of tongue length trailer increases in 1'', from 30'' to 48''. The maximum and minimum jackknife angle is highlighted in yellow.
-We can find the worst case scenario for width and tongue length trailer variation showing in the next table.
-
-![Table_jkk](https://user-images.githubusercontent.com/57597627/86279031-fc479d00-bb9e-11ea-876d-fc0d013a6554.png)
 ### Trailer Tongue
 There are 3 main styles of tongue
 * The straight tongue
@@ -44,6 +29,20 @@ In the following images you can see some examples of the measurement of trailer 
 ![trailer3](https://user-images.githubusercontent.com/63832061/86286347-e7253b00-bbab-11ea-99c8-87fe03827554.PNG)
 ![trailer2](https://user-images.githubusercontent.com/63832061/86286394-fc01ce80-bbab-11ea-939c-d5015dcbe779.PNG)
 ![trailer1](https://user-images.githubusercontent.com/63832061/86286416-06bc6380-bbac-11ea-9b1e-76be91eff347.png)
+### Jackknife restrictions
+To prevent a possible collision with trailer and vehicle called event jackknife a solution is keep trailer restricted in range of angle movement from hitch. This angle are directly dependent from trailer width (**W**) and trailer tongue length (**g**).
+The size of Cargo Trailer and Utility Trailer are showing in the two images below.
 
+![Table1](https://user-images.githubusercontent.com/57429237/86169605-83354080-badf-11ea-964b-3524a04f05bf.png)
+![Table2](https://user-images.githubusercontent.com/57429237/86169732-abbd3a80-badf-11ea-8ed7-af5de5e57579.png)
+
+We can obtain the relation of the tongue length and width of trailer, finding the geometrically jackknife angle (in degrees).
+Using the equation:
+![Equation](https://user-images.githubusercontent.com/57597627/86279946-83e1db80-bba0-11ea-81e9-6e293821b471.png)
+
+The variation of tongue length trailer increases in 1'', from 30'' to 48''. The maximum and minimum jackknife angle is highlighted in yellow.
+We can find the worst case scenario for width and tongue length trailer variation showing in the next table.
+
+![Table_jkk](https://user-images.githubusercontent.com/57597627/86279031-fc479d00-bb9e-11ea-876d-fc0d013a6554.png)
 
 
