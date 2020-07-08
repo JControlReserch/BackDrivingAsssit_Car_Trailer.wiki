@@ -7,7 +7,26 @@ Rewriting the model as a differential equation  we arrive at
 
 ![model](https://user-images.githubusercontent.com/57597627/86969092-d5efa780-c132-11ea-99aa-7c50d3ecfad6.JPG)
 
-Prueba
+Where:
+
+_**x1**_, position in the axle x of rear axle P1 (m)
+
+_**y1**_, position in the axle y of rear axle P1 (m)
+
+_**Psi1**_, direction angle of rear axle P1 (rad)
+
+_**DeltaF**_, direction angle "steering wheel" (rad)
+
+_**gamma**_, hitch angle vehicle-trailer Q1 and Q2 (rad)
+
+_**v**_, vehicle speed (m/s)
+
+_**l1**_, distance between front and rear axle (m)
+
+_**l12**_, distance between rear axle and hitch (m)
+
+_**l2**_, trailer length (m)
+
 
 ## Model Validation
 To validate the Car-Trailer Model, the differential equations model was implemented in Simulink. The car selected for validation is Volvo xc2019 SUV and the trailer selected is shows in the image below. 
