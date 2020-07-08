@@ -1,5 +1,6 @@
 ## Car and Trailer Model Equations
 The model equations of the car and trailer was obtained by the publication [Back Driving Assistant for Passenger Cars with Trailer](https://www.researchgate.net/publication/228422811_Back_Driving_Assistant_for_Passenger_Cars_with_Trailer).
+
 This model for the car movement is called a bike model you can read more about in [Wiki-Kinematics Bicycle Model](https://github.com/lfc-256/ControlBDA/wiki/Modelling-of-wheeled-vehicles#kinematics-bicycle-model).
 
 Rewriting the model as a differential equation  we arrive at 
