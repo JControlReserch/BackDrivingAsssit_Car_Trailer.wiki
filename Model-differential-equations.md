@@ -1,4 +1,3 @@
-# Car and 
 ## Car and Trailer model equations
 
 here equation
