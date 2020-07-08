@@ -1,8 +1,14 @@
 ## Car and Trailer Model Equations
-In this section the model equations of the car and trailer system will be obtained. Following the Ackermann steering geometry, all wheels are aligned to move in circles around a common centre, showing in the next figure.
+The model equations of the car and trailer was obtained by the publication [Back Driving Assistant for Passenger Cars with Trailer](https://www.researchgate.net/publication/228422811_Back_Driving_Assistant_for_Passenger_Cars_with_Trailer).
+This model for the car movement is called a bike model you can read more about in [Wiki-Kinematics Bicycle Model](https://github.com/lfc-256/ControlBDA/wiki/Modelling-of-wheeled-vehicles#kinematics-bicycle-model).
+
+Rewriting the model as a differential equation  we arrive at 
 
 
-here equation
+
+
+
+
 ## Model Validation
 Description
 ### Trailer Tongue
