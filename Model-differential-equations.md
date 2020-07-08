@@ -14,6 +14,8 @@ To validate the Car-Trailer Model, the differential equations model was implemen
 
 
 ![trailer2](https://user-images.githubusercontent.com/63832061/86286394-fc01ce80-bbab-11ea-939c-d5015dcbe779.PNG)
+
+
 The dimensions of the volvo xc2019 can be found [here](https://github.com/lfc-256/ControlBDA/blob/master/External/Knowledg_sharing/CAR%20PARAMETERS.pdf).
 
 
