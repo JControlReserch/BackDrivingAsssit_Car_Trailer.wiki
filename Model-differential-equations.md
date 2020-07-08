@@ -1,8 +1,9 @@
-## Car and Trailer model equations
+## Car and Trailer Model Equations
 
 here equation
 
 ## Model Validation
+Description
 ### Trailer Tongue
 There are 3 main styles of tongue
 * The straight tongue
