@@ -1,4 +1,7 @@
 ## Car and Trailer Model Equations
+In this section the model equations of the car and trailer system will be obtained. Following the Ackermann steering geometry, all wheels are aligned to move in circles around a common centre, showing in the next figure.
+
+
 here equation
 ## Model Validation
 Description
