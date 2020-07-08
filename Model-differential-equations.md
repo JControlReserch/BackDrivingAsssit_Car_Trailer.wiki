@@ -8,8 +8,9 @@ Rewriting the model as a differential equation  we arrive at
 
 Prueba
 ## Model Validation
-Description
+To validate the Car-Trailer Model, the differential equations model was implemented in Simulink. The car selected for validation is Volvo xc2019 SUV and the trailer selected is shows in the image below. The dimensions of the volvo xc2019 can be found [here](https://github.com/lfc-256/ControlBDA/blob/master/External/Knowledg_sharing/CAR%20PARAMETERS.pdf).
 
+The jackknife resctriction was added to the Simulink model. The restriction anticipate some impact from the trailer to the car when the car describes a curved trajectory. The sections **Trailer Tongue** and **Jackknife restrictions** describe the parameters considered for the jackknife 
 
 ### Trailer Tongue
 There are 3 main styles of tongue
