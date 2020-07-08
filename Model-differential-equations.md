@@ -12,6 +12,7 @@ To validate the Car-Trailer Model, the differential equations model was implemen
 
 The jackknife resctriction was added to the Simulink model. The restriction anticipate some impact from the trailer to the car when the car describes a curved trajectory. The sections **Trailer Tongue** and **Jackknife restrictions** describe the parameters considered for the jackknife 
 
+In both cases, the model behaves as expected.
 ### Trailer Tongue
 There are 3 main styles of tongue
 * The straight tongue
