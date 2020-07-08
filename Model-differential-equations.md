@@ -1,7 +1,5 @@
 ## Car and Trailer Model Equations
-
 here equation
-
 ## Model Validation
 Description
 ### Trailer Tongue
@@ -9,7 +7,6 @@ There are 3 main styles of tongue
 * The straight tongue
 * The Compound tongue
 * The "A" frame tongue
-
 The longer a tongue can be (to a point where the tongue weight becomes excessive) the more smoothly and stable the trailer will travel. It will also be more responsive and forgiving when reversing.
 Short tongue trailers are prone to rapid and sometimes unexpected turning, slight movements of the towing vehicle can put the trailer into a jackknife in a moment of inattention.
 
