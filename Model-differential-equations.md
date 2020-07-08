@@ -4,10 +4,7 @@ This model for the car movement is called a bike model you can read more about i
 
 Rewriting the model as a differential equation  we arrive at 
 
-
-
-
-
+![model](https://user-images.githubusercontent.com/57597627/86969092-d5efa780-c132-11ea-99aa-7c50d3ecfad6.JPG)
 
 ## Model Validation
 Description
