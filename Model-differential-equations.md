@@ -53,6 +53,8 @@ The next figures are the result of simulations to validate the model. The image 
 2. Winding trajectory  simulation with a speed of approximately 10km/h and Steering angle of 25° with an 80% tolerance for jackknife angle.
 ![winding_positive](https://user-images.githubusercontent.com/63833462/86989005-17964780-c15f-11ea-9848-ff5e09605148.png)
 ![winding_reverse](https://user-images.githubusercontent.com/63833462/86989018-21b84600-c15f-11ea-9478-aa4f79711013.png)
+
+In both simulations the results are as expected according to the model used.
 ### Trailer Tongue
 There are 3 main styles of tongue
 * The straight tongue
