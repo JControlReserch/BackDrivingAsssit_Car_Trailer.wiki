@@ -40,7 +40,16 @@ The dimensions of the volvo xc2019 can be found [here](https://github.com/lfc-25
 
 The jackknife resctriction was added to the Simulink model. The restriction anticipate some impact from the trailer to the car when the car describes a curved trajectory. The sections **Trailer Tongue** and **Jackknife restrictions** describe the parameters considered for the jackknife 
 
-In both cases, the model behaves as expected.
+The next figures are the result of simulations to validate the model. The image shows 4 plots.  
+First plot, shows the angle of the manoeuver. 
+Second plot, shows angle of the hitch, jackknife angle and the restriction. 
+Third plot, shows two lines representing the car and trailer.Both move according to the model. 
+The last plot,shows the displacement of cart and trailer, but now with squares that representing the car and trailer.
+ 
+Straight trajectory simulation with a speed of approximately 10km/h with an 80% tolerance for jackknife angle.
+Winding trajectory  simulation with a speed of approximately 10km/h and Steering angle of 25° with an 80% tolerance for jackknife angle.
+
+
 ### Trailer Tongue
 There are 3 main styles of tongue
 * The straight tongue
