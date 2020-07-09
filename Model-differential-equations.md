@@ -46,10 +46,13 @@ The next figures are the result of simulations to validate the model. The image 
 * Third plot, shows two lines representing the car and trailer.Both move according to the model. 
 * The last plot,shows the displacement of cart and trailer, but now with squares that representing the car and trailer.
  
-Straight trajectory simulation with a speed of approximately 10km/h with an 80% tolerance for jackknife angle.
-Winding trajectory  simulation with a speed of approximately 10km/h and Steering angle of 25° with an 80% tolerance for jackknife angle.
+1. Straight trajectory simulation with a speed of approximately 10km/h with an 80% tolerance for jackknife angle.
+![straight_positive](https://user-images.githubusercontent.com/63833462/86988948-00eff080-c15f-11ea-8ef6-4fe9fb25ffc9.png)
+![straight_reverse](https://user-images.githubusercontent.com/63833462/86988980-0d744900-c15f-11ea-86f4-2ff1e4dd5e9d.png)
 
-
+2. Winding trajectory  simulation with a speed of approximately 10km/h and Steering angle of 25° with an 80% tolerance for jackknife angle.
+![winding_positive](https://user-images.githubusercontent.com/63833462/86989005-17964780-c15f-11ea-9848-ff5e09605148.png)
+![winding_reverse](https://user-images.githubusercontent.com/63833462/86989018-21b84600-c15f-11ea-9478-aa4f79711013.png)
 ### Trailer Tongue
 There are 3 main styles of tongue
 * The straight tongue
