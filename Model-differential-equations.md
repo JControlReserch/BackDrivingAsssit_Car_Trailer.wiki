@@ -38,7 +38,7 @@ To validate the Car-Trailer Model, the differential equations model was implemen
 The dimensions of the volvo xc2019 can be found [here](https://github.com/lfc-256/ControlBDA/blob/master/External/Knowledg_sharing/CAR%20PARAMETERS.pdf).
 
 
-The jackknife resctriction was added to the Simulink model. The restriction anticipate some impact from the trailer to the car when the car describes a curved trajectory. The sections **Trailer Tongue** and **Jackknife restrictions** describe the parameters considered for the jackknife 
+The jackknife resctriction was added to the Simulink model. The restriction anticipate some impact from the trailer to the car when the car describes a curved trajectory. The sections [Trailer Tongue](https://github.com/lfc-256/ControlBDA/wiki/Model-differential-equations#trailer-tongue) and **Jackknife restrictions** describe the parameters considered for the jackknife 
 
 The next figures are the result of simulations to validate the model. The image shows 4 plots. 
 *  First plot, shows the angle of the manoeuver. 
