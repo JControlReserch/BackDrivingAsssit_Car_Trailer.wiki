@@ -29,7 +29,7 @@ _**l2**_, trailer length (m)
 
 
 ## Model Validation
-To validate the Car-Trailer Model, the differential equations model was implemented in Simulink. The car selected for validation is Volvo xc2019 SUV and the trailer selected is shows in the image below. 
+To validate the Car-Trailer Model, the differential equations model was implemented in Simulink. The car selected for validation is Volvo xc2019 SUV and the trailer selected is shown in the image below. 
 
 
 ![trailer2](https://user-images.githubusercontent.com/63832061/86286394-fc01ce80-bbab-11ea-939c-d5015dcbe779.PNG)
