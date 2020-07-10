@@ -17,4 +17,4 @@ Lateral control for passenger cars with trailer WIKI
 - [[Glossary]]
 - [[Appendix]]
     - [Ackermann steering geometry](https://github.com/lfc-256/ControlBDA/wiki/Appendix#ackermanm-steering-geometry)
-    - [The general n-trailer](https://github.com/lfc-256/ControlBDA/wiki/Modelling-of-wheeled-vehicles#the-general-n-trailer)
+    - [The general n-trailer](https://github.com/lfc-256/ControlBDA/wiki/Appendix#the-general-n-trailer)
