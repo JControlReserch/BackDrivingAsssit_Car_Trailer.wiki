@@ -85,16 +85,6 @@ When applying Instantaneous Center of Rotation (see the image above) the followi
 ![f17]
 
 
-## The general _n_-trailer
-The _n_-trailer system, i.e. a mobile robot pulling an arbitrary number of trailers is a typical example of system in which the nonholonomic kinematic constraints, due to the assumption of rolling without slipping of the wheels, play a determinant role. The configuration of the system is given by two position coordinates and _n_+1 angles and, normally, two are the available inputs, representing the steering and translational actuators of the pulling cart. The number of trailers can be increased at will: adding a trailer simply means adding a nonholonomic constraint to the system or, equivalently, an orientation angle to the configuration space.
-
-The usual model for the pulling cart and for the trailers consistes of a single axle with two wheels that are assumed parallel, neglecting, in the steering pair, the difference due to the fact that rotations must occur around a single center of rotation. Each axle is hitched to the preceding trailer by means of a rigid bar. Every axle is hitched exactly in the middle of the axle in front of it, i.e. only axle-to-axle connection are present. We will call this the _standard n_-trailer problem. The peculiarity of this kind of system is that its nonholonomic structure, which "permits" controllability even if the system is underactuated, is directly visible in the model formulation as a collection of nonholonomic constraints on the velocity. In geometric terms, the _n_-trailer can be seen as an higher order contact manifold whose defining functions are the set of non-integrable one forms corresponding to the velocity constraints on the wheels. The resulting system can be converted into a particular canonical form, called chained form for which the handling of the problems result simplified. Although nonlinear, it has an underlying linear structure, reminiscent of the Brunovsky normal form. Since it was introduced, the chained form has been extensively used to treat all of the relevant control problems of the nonholonomic systems.
-
-In many practical situations, the standard n-trailer is not a realistic configuration: in fact, to improve maneuverability or due to the cumbersome shape of the trailer body, it happens that a trailer can be attached not exactly in the middle of the preceding axle but at a positive distance from it. When one or more trailers present off-hitching, we will name the system _general n_-trailer. Examples of such systems are the truck and trailers that we normally see on our highways or a real car pulling a trailer, or special articulated vehicles. The general n-trailer problem is known not to be flat because the off-axle hitches introduce irregularities.
-
-![generalntrailer](https://user-images.githubusercontent.com/63832061/81509376-cdfcbe00-92cf-11ea-8345-d75e7f143fb3.PNG)
-
-
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{\theta}=\omega=\frac{v}{R}
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=tan\delta=\frac{L}{R}
 [f3]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{\theta}=\omega=\frac{v}{R}=\frac{vtan\delta}{L}
