@@ -94,8 +94,9 @@ The model used described the movement of the vehicle, it's commonly known as Bic
 
 The front wheel of the car will be referred to as body 0, the car as a body 1 and the trailer as a body 2. See figure below.
 ![image](https://user-images.githubusercontent.com/57597627/87148403-ef4c3d00-c273-11ea-8257-95b72a7a92bd.png) 
+The position of body _i_ in the plane is specified by the global coordinates of the origin _P_i_. The point _P_0_ on body 0 is fixed in the _L_1_ frame. The point _Q_1_ concide with the point _Q_2_ on body 2.  See figure below.
 
-
+![image](https://user-images.githubusercontent.com/57597627/87149825-9500ab80-c276-11ea-90ea-d138509aaaca.png)
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{\theta}=\omega=\frac{v}{R}
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=tan\delta=\frac{L}{R}
