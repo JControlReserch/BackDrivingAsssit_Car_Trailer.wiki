@@ -85,6 +85,14 @@ When applying Instantaneous Center of Rotation (see the image above) the followi
 ![f17]
 
 
+## Vehicle + trailer
+
+The model of the vehicle + trailer was obtained from the publication [_"Back Driving Assistants for Passenger Cars with Trailer"_](http://wolfgang-reinelt.de/papers/LundquistR_2006_SAE.pdf) written by Christian Lunquist, Wolfgang Reinelt y Olof Enqvist in 2006. 
+The model used described the movement of the vehicle, it's commonly known as Bicycle Model. This is from two middle points (**P_0** y **P_1**) located in the front and rear axle you can analyze the movements it makes. See figure below.
+
+![image](https://user-images.githubusercontent.com/57597627/87144302-2703b680-c26d-11ea-96e6-23585eb047df.png)
+ 
+
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{\theta}=\omega=\frac{v}{R}
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=tan\delta=\frac{L}{R}
 [f3]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{\theta}=\omega=\frac{v}{R}=\frac{vtan\delta}{L}
