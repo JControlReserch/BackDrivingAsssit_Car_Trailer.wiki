@@ -91,7 +91,11 @@ The model of the vehicle + trailer was obtained from the publication [_"Back Dri
 The model used described the movement of the vehicle, it's commonly known as Bicycle Model. This is from two middle points (**P_0** y **P_1**) located in the front and rear axle you can analyze the movements it makes. See figure below.
 
 ![image](https://user-images.githubusercontent.com/57597627/87144302-2703b680-c26d-11ea-96e6-23585eb047df.png)
- 
+
+The front wheel of the car will be referred to as body 0, the car as a body 1 and the trailer as a body 2. See figure below.
+![image](https://user-images.githubusercontent.com/57597627/87148403-ef4c3d00-c273-11ea-8257-95b72a7a92bd.png) 
+
+
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=\dot{\theta}=\omega=\frac{v}{R}
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=tan\delta=\frac{L}{R}
