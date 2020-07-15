@@ -1,4 +1,4 @@
-To design the PI controller, we use the following equation linearized around <img src="https://render.githubusercontent.com/render/math?math=\gamma = 0"> and <img src="https://render.githubusercontent.com/render/math?math=\delta_{F}= 0">. In addition, reverse conduction is assumed.
+To design the PI controller, we use the following equation linearized around <img src="https://render.githubusercontent.com/render/math?math=\gamma = 0"> and <img src="https://render.githubusercontent.com/render/math?math=\delta_{F}= 0">. In addition, reverse conduction is assumed. The equation linearized was obtained from [Back Driving Assistant for Passenger Cars with Trailer](https://www.researchgate.net/publication/228422811_Back_Driving_Assistant_for_Passenger_Cars_with_Trailer).
 
 <p align="center">
 <img width="291" height="72" src="https://user-images.githubusercontent.com/63833462/87590033-c67cdb00-c6ab-11ea-848a-e579d487108a.JPG">  
@@ -13,5 +13,5 @@ From the previous equation, a transfer function of the system is obtained.The fo
 </p>
 The transfer function is:
 <p align="center">
-<img width="257" height="65" src="https://user-images.githubusercontent.com/63833462/87592955-50c73e00-c6b0-11ea-834e-bbdf38ce1667.JPG">  
+<img width="257" height="65" src="https://user-images.githubusercontent.com/63833462/87594429-8b31da80-c6b2-11ea-8b26-0305ac176c2d.JPG">  
 </p>
