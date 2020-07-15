@@ -1,0 +1,1 @@
+To design the PI controller, we use the following equation linearized around <img src="https://render.githubusercontent.com/render/math?math=\gamma = 0"> and <img src="https://render.githubusercontent.com/render/math?math=\delta_{F}= 0">. In addition, reverse conduction is assumed.
