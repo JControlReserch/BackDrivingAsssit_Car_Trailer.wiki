@@ -17,7 +17,7 @@ Therefore, the transfer function is:
 </p>
 
 ## PI Control
-PI controller is designed by assigning poles . The polynomial <img src="https://render.githubusercontent.com/render/math?math=(s-2)^2"> is chosen to ensure stabilityof the system.
+PI controller is designed by assigning poles . The polynomial <img src="https://render.githubusercontent.com/render/math?math=(s%2B2)^2"> is chosen to ensure stabilityof the system.
  
 The transfer function of PI Controller is
 
