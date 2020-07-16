@@ -37,7 +37,25 @@ Ergo
 </p>
 
 ## Optimal control
+The following control signal is proposed in [Back Driving Assistant for Passenger Cars with Trailer](https://www.researchgate.net/publication/228422811_Back_Driving_Assistant_for_Passenger_Cars_with_Trailer) to implement  Optimal control.
+
+<p align="center">
+<img width="271" height="62.5" src="https://user-images.githubusercontent.com/63833462/87725896-b59f9880-c783-11ea-8b98-164475f09b82.JPG">  
+</p>
+
+Also
+* <img src="https://render.githubusercontent.com/render/math?math=c_1 = \frac{v}{l_1}">
+* <img src="https://render.githubusercontent.com/render/math?math=c_2 = \frac{v}{l_2}">
+* <img src="https://render.githubusercontent.com/render/math?math=c_3 = \frac{vl_{12}}{l_1l_2}">
+* <img src="https://render.githubusercontent.com/render/math?math=k">, constant to smooth the response of the control signal
+* <img src="https://render.githubusercontent.com/render/math?math=r_{\gamma}">, refence value from steering wheel
+
+The control signal replace the original input <img src="https://render.githubusercontent.com/render/math?math=u=tan \delta_{F}">, so
+
+<p align="center">
+<img width="587" height="63" src="https://user-images.githubusercontent.com/63833462/87726410-92291d80-c784-11ea-8f35-cc36bc3cbd2c.JPG">  
+</p>
 
 
-## Model free control
+## Model free control 
 
