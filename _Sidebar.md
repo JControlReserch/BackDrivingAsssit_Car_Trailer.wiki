@@ -12,7 +12,7 @@ Lateral control for passenger cars with trailer WIKI
 - [[Vehicle control]]
     - [Optimal control](https://github.com/lfc-256/ControlBDA/wiki/Vehicle-control#optimal-control)
     - [PI control](https://github.com/lfc-256/ControlBDA/wiki/Vehicle-control#pi-control)
-    - [Model-free control](NA)
+    - [Model-free control](https://github.com/lfc-256/ControlBDA/wiki/Vehicle-control#model-free-control)
 - [[Testing]]
 - [[Results]]
 - [[Glossary]]
