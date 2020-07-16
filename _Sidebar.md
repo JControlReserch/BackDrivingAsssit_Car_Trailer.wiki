@@ -10,7 +10,7 @@ Lateral control for passenger cars with trailer WIKI
     - [Car and Trailer model equations](https://github.com/lfc-256/ControlBDA/wiki/Model-differential-equations#car-and-trailer-model-equations)
     - [Model Validation](https://github.com/lfc-256/ControlBDA/wiki/Model-differential-equations#model-validation)
 - [[Vehicle control]]
-    - [Optimal control](NA)
+    - [Optimal control](https://github.com/lfc-256/ControlBDA/wiki/Vehicle-control#optimal-control)
     - [PI control](https://github.com/lfc-256/ControlBDA/wiki/Vehicle-control#pi-control)
     - [Model-free control](NA)
 - [[Testing]]
