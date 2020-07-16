@@ -53,7 +53,7 @@ Also
 The control signal replace the original input <img src="https://render.githubusercontent.com/render/math?math=u=tan \delta_{F}">, so
 
 <p align="center">
-<img width="587" height="63" src="https://user-images.githubusercontent.com/63833462/87726410-92291d80-c784-11ea-8f35-cc36bc3cbd2c.JPG">  
+<img width="293.5" height="31.5" src="https://user-images.githubusercontent.com/63833462/87726410-92291d80-c784-11ea-8f35-cc36bc3cbd2c.JPG">  
 </p>
 
 
