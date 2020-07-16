@@ -36,3 +36,5 @@ Ergo
 <img width="135" height="109" src="https://user-images.githubusercontent.com/63833462/87596049-144a1100-c6b5-11ea-8373-4eacfc670957.JPG">  
 </p>
 
+## Optimal control
+
