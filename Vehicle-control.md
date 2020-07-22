@@ -43,7 +43,7 @@ The following control signal is proposed in [Back Driving Assistant for Passenge
 <img width="271" height="62.5" src="https://user-images.githubusercontent.com/63833462/87725896-b59f9880-c783-11ea-8b98-164475f09b82.JPG">  
 </p>
 
-Also
+Where:
 * <img src="https://render.githubusercontent.com/render/math?math=c_1 = \frac{v}{l_1}">
 * <img src="https://render.githubusercontent.com/render/math?math=c_2 = \frac{v}{l_2}">
 * <img src="https://render.githubusercontent.com/render/math?math=c_3 = \frac{vl_{12}}{l_1l_2}">
